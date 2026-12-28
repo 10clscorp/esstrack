@@ -48,7 +48,7 @@ export default function ESSTrackHome() {
       <section className="w-full bg-black border-b border-line">
         <div className="max-w-[1440px] mx-auto">
           <img
-            src="/img/banner1.png"
+            src="/img/banner1.jpg"
             alt="ESS Track — Fleet Tracking / Monitoring"
             className="w-full h-auto block"
           />
