@@ -37,8 +37,8 @@ export default function ESSTrackHome() {
       <PageHero
         video="/videos/fleet-tracker-highway.mp4"
         crumb="ESS-Track"
-        title="PTA-licensed vehicle telematics & recovery."
-        lede="Satellite GPS tracking, emergency engine cut-off, and 24/7 central SOC recovery assistance across Pakistan."
+        title="Pakistan's largest and most reliable telemetry and recovery solution"
+        lede="Vehicle tracking and fleet management"
         badges={['PTA Licensed Operator', 'SECP Registered', '24/7 Karachi SOC', '10+ Years in Field']}
       />
 
@@ -171,19 +171,6 @@ export default function ESSTrackHome() {
                 </p>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Banner 2: Network Security Monitoring */}
-      <section className="bg-white pt-12">
-        <div className="max-w-[1280px] mx-auto px-6">
-          <div className="max-w-[1040px] mx-auto rounded-[16px] overflow-hidden border border-line shadow-xs bg-white">
-            <img
-              src="/img/banner2.png"
-              alt="Network Security Monitoring"
-              className="w-full h-auto block"
-            />
           </div>
         </div>
       </section>
