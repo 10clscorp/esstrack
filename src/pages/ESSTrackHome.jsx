@@ -153,7 +153,7 @@ export default function ESSTrackHome() {
             </div>
 
             <div className="rounded-[16px] bg-white border border-line overflow-hidden shadow-xs flex flex-col justify-between">
-              <img src="/img/cctv-engineer.jpg" alt="Anti-tamper fitting" className="w-full h-48 object-cover" />
+              <img src="/img/anti-tamper.jpg" alt="Anti-tamper fitting" className="w-full h-48 object-cover" />
               <div className="p-7">
                 <h3 className="font-display font-bold text-ink text-[18px] mb-2">Proactive Anti-Tamper Alerts</h3>
                 <p className="text-[14px] text-mute leading-relaxed">
@@ -163,11 +163,11 @@ export default function ESSTrackHome() {
             </div>
 
             <div className="rounded-[16px] bg-white border border-line overflow-hidden shadow-xs flex flex-col justify-between">
-              <img src="/img/genset.jpg" alt="Cold-chain and fuel monitoring" className="w-full h-48 object-cover" />
+              <img src="/img/battery-tamper.jpg" alt="Battery tamper detection installation" className="w-full h-48 object-cover" />
               <div className="p-7">
-                <h3 className="font-display font-bold text-ink text-[18px] mb-2">Sensor & Cold-Chain Telemetry</h3>
+                <h3 className="font-display font-bold text-ink text-[18px] mb-2">Battery Tamper Detection</h3>
                 <p className="text-[14px] text-mute leading-relaxed">
-                  Support for refrigerated truck temperature sensors and fuel level monitoring with immediate threshold breach alerts.
+                  Immediate alerts if main vehicle battery power is disconnected or tampered with, backed by internal reserve power.
                 </p>
               </div>
             </div>
